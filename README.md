@@ -43,8 +43,8 @@ npm start
 - `src/config.js` Env config
 
 ## 📸 Ekran Görüntüleri
-![ShadowNote Ekran 1](assets/image_1.jpeg)
-![ShadowNote Ekran 2](assets/image_2.jpeg)
+<img src="assets/image_1.jpeg" alt="ShadowNote Ekran 1" width="360" />
+<img src="assets/image_2.jpeg" alt="ShadowNote Ekran 2" width="360" />
 
 ## 🛡️ Güvenlik Notu
 - Secret ve URL değerleri `.env` içindedir.
