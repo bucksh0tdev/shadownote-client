@@ -1,64 +1,66 @@
-# ShadowNote Client
+# shadownote-client
 
-React client for ShadowNote. Mobile-first UI with realtime feed, anonymous posting, and popularity sorting.
+> Anonim itiraflar için mobil odaklı, gerçek zamanlı akış arayüzü. ⚡️
 
-**Highlights**
-- Realtime updates via WebSocket
-- Mobile-first layout and animations
-- Anonymous posting flow with validation
-- Live online counter and popularity sorting
+[![stars](https://img.shields.io/github/stars/bucksh0tdev/shadownote-client?style=social)](https://github.com/bucksh0tdev/shadownote-client)
+[![issues](https://img.shields.io/github/issues/bucksh0tdev/shadownote-client)](https://github.com/bucksh0tdev/shadownote-client/issues)
+[![last-commit](https://img.shields.io/github/last-commit/bucksh0tdev/shadownote-client)](https://github.com/bucksh0tdev/shadownote-client/commits/main)
+[![react](https://img.shields.io/badge/react-18-61dafb)](https://react.dev)
+[![tailwind](https://img.shields.io/badge/tailwind-3-38bdf8)](https://tailwindcss.com)
 
-**Tech Stack**
-- React (CRA)
-- Tailwind CSS
-- WebSocket client
+## ✨ Öne Çıkanlar
+- WebSocket ile gerçek zamanlı güncellemeler
+- Mobil-öncelikli arayüz ve akıcı animasyonlar
+- Anonim gönderi akışı ve doğrulama
+- Canlı online sayacı ve popüler sıralama
 
-**Requirements**
-- Node.js 18+
+## 🧭 Mimari Akış
+- Mobil istemci → WebSocket bağlantısı
+- Sunucudan gelen akış → React render
+- Kullanıcı aksiyonları → WS mesajları
 
-**Quick Start**
+## ⚙️ Kurulum
+1. `.env.example` dosyasını `.env` olarak kopyala.
+2. Bağımlılıkları yükle.
 ```bash
 npm install
-cp .env.example .env
+```
+3. Dev sunucuyu başlat.
+```bash
 npm start
 ```
 
-**Scripts**
-- `npm start` dev server
-- `npm run build` production build
-- `npm run tailwind` watch Tailwind compile
+## 🔧 Ortam Değişkenleri
+- `REACT_APP_API_URL` Backend HTTP base URL
+- `REACT_APP_WS_URL` Backend WebSocket URL
+- `REACT_APP_DEV_WS_URL` Opsiyonel dev WebSocket URL
+- `REACT_APP_DEV` `true` veya `false`
+- `REACT_APP_INSTAGRAM_URL` Header sosyal link
 
-**Environment**
-Create `.env` from `.env.example`.
+## 📁 Proje Yapısı
+- `src/shadow` Ekranlar ve yerleşimler
+- `src/utils` Yardımcılar, auth ve WS yardımcıları
+- `src/config.js` Env config
 
-| Variable | Purpose |
-| --- | --- |
-| `REACT_APP_API_URL` | Backend API base URL |
-| `REACT_APP_WS_URL` | Production WebSocket URL |
-| `REACT_APP_DEV_WS_URL` | Dev WebSocket URL |
-| `REACT_APP_DEV` | `true` enables dev mode |
-| `REACT_APP_INSTAGRAM_URL` | Social link in header |
+## 📸 Ekran Görüntüleri
+![ShadowNote Ekran 1](assets/image_1.jpeg)
+![ShadowNote Ekran 2](assets/image_2.jpeg)
 
-**App Flow**
-1. Connects to WebSocket.
-2. Sends `login` with a device fingerprint.
-3. Uses `ping` to fetch feed and popularity list.
-4. Sends `send`, `like`, and `dislike` events.
+## 🛡️ Güvenlik Notu
+- Secret ve URL değerleri `.env` içindedir.
+- Repo içinde hassas bilgi tutulmaz.
 
-**Screens**
-- Home feed
-- Send post
-- Popular list
-- Error and mobile orientation handling
+## 🗺️ Yol Haritası
+- İçerik moderasyonu ve raporlama akışı
+- Akış performans optimizasyonları
+- Daha zengin animasyon ve haptik geri bildirim
 
-**Structure**
-- `src/shadow` screens and layouts
-- `src/utils` helpers, auth, websocket utils
-- `src/config.js` env config
+## 🤝 Katkı
+- Issue açarak öneri bırakabilirsin.
+- PR'larda mevcut kod stilini koru.
 
-**Customization**
-- Update colors and gradients in `src/utils/custom.css` and `src/utils/tailwind.css`.
-- Header social link comes from `REACT_APP_INSTAGRAM_URL`.
+## 🔗 İlgili Repo
+- Backend: `shadownote-backend`
 
-**License**
-MIT
+## 📄 Lisans
+- MIT
